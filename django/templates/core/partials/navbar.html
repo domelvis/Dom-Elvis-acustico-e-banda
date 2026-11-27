@@ -1,14 +1,19 @@
+{% load static %}
 <header class="site-header">
   <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4" aria-label="Navegação principal">
     <a href="{% url 'home' %}#inicio" class="brand-lockup" aria-label="Dom Elvis, início">
-      <span class="brand block text-xl font-bold tracking-[.18em]">DOM ELVIS</span>
-      <span class="brand-caption">Eventos & Acústico e Banda</span>
+      <img class="brand-mark" src="{% static 'img/dom-elvis-mark.svg' %}" alt="" aria-hidden="true">
+      <span class="brand-copy">
+        <span class="brand brand-wordmark block font-bold">DOM ELVIS</span>
+        <span class="brand-caption">Eventos & Acústico e Banda</span>
+      </span>
     </a>
     <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">
       <span class="sr-only">Abrir menu</span><span aria-hidden="true">☰</span>
     </button>
     <div id="main-menu" class="site-menu">
       <a href="{% url 'home' %}#projeto" class="nav-link">O artista</a>
+      <a href="{% url 'home' %}#historia" class="nav-link">Trajetória</a>
       <a href="{% url 'home' %}#formatos" class="nav-link">Experiências</a>
       <a href="{% url 'home' %}#repertorio" class="nav-link">Repertório</a>
       <a href="{% url 'home' %}#agenda" class="nav-link">Agenda</a>

@@ -3,7 +3,31 @@ from unittest.mock import patch
 from django.test import SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
 
+from .context_processors import site_settings
 from .models import Equipment, EventType, MediaItem, QuoteRequest
+
+
+class SiteSocialLinksTests(SimpleTestCase):
+    @override_settings(
+        SOCIAL_INSTAGRAM_URL="https://www.instagram.com/domelvisguitar/",
+        SOCIAL_TIKTOK_URL="https://www.tiktok.com/@domelvisguitar",
+        SOCIAL_FACEBOOK_URL="https://web.facebook.com/elvis.marcelo.pereira.de.souza/",
+        SOCIAL_LINKEDIN_URL="javascript:alert(1)",
+    )
+    def test_exposes_configured_https_profiles_only(self):
+        context = site_settings(None)
+
+        self.assertEqual(
+            [(item["name"], item["url"]) for item in context["SOCIAL_LINKS"]],
+            [
+                ("Instagram", "https://www.instagram.com/domelvisguitar/"),
+                ("TikTok", "https://www.tiktok.com/@domelvisguitar"),
+                (
+                    "Facebook",
+                    "https://web.facebook.com/elvis.marcelo.pereira.de.souza/",
+                ),
+            ],
+        )
 
 
 class MediaItemEmbedUrlTests(SimpleTestCase):
@@ -112,6 +136,16 @@ class EquipmentRentalPageTests(TestCase):
 
 
 class MediaGalleryPageTests(TestCase):
+    def test_homepage_shows_artist_history(self):
+        response = self.client.get(reverse("home"))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, "Dom Elvis Guitar")
+        self.assertContains(response, "Minha história na música começou aos 16 anos")
+        self.assertContains(response, "Barulhada do Skate")
+        self.assertContains(response, "Equilíbrio Mental")
+        self.assertContains(response, "Miriam Rosa")
+
     def test_embeds_active_youtube_videos(self):
         MediaItem.objects.create(
             title="Performance ao vivo 1",
