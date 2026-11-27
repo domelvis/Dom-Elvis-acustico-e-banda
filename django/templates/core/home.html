@@ -1,0 +1,147 @@
+{% load static %}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dom Elvis Acústico Guitar. Música ao vivo para eventos corporativos, culturais, motoclubes e celebrações. Solicite seu orçamento.">
+  <meta name="theme-color" content="#0D0D0D">
+  <title>Dom Elvis Acústico Guitar | Música e Produções</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="{% static 'css/site.css' %}">
+</head>
+<body class="bg-[#0D0D0D] text-slate-100 antialiased">
+<header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-black/85 backdrop-blur-xl">
+  <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4" aria-label="Navegação principal">
+    <a href="#inicio" class="leading-tight"><span class="brand block text-xl font-bold tracking-[.18em]">DOM ELVIS</span><span class="text-[10px] uppercase tracking-[.2em] text-slate-400">Acústico Guitar & Produções</span></a>
+    <button id="menu-toggle" class="rounded border border-white/20 px-3 py-2 md:hidden" aria-expanded="false" aria-controls="main-menu">Menu</button>
+    <div id="main-menu" class="hidden absolute left-0 right-0 top-full flex-col gap-5 border-b border-white/10 bg-[#111] p-6 md:static md:flex md:flex-row md:items-center md:border-0 md:bg-transparent md:p-0">
+      <a href="#projeto" class="nav-link">O Projeto</a><a href="#formatos" class="nav-link">Formatos</a><a href="#repertorio" class="nav-link">Repertório</a><a href="#videos" class="nav-link">Vídeos</a><a href="#contato" class="nav-link">Contato</a>
+      <a href="#contato" class="btn-primary text-center">Solicitar orçamento</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero relative flex min-h-[92vh] items-center pt-28">
+  <div class="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/25"></div>
+  <div class="relative mx-auto w-full max-w-7xl px-5 py-24">
+    <p class="mb-5 text-xs font-semibold uppercase tracking-[.32em] text-amber-500">Música ao vivo • Shows • Produções</p>
+    <h1 class="brand max-w-4xl text-4xl font-semibold leading-tight sm:text-5xl lg:text-7xl">A Energia do Rock e a Sofisticação do Acústico no Seu Evento.</h1>
+    <p class="mt-7 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">Dom Elvis Acústico Guitar: trilha sonora sob medida para eventos corporativos, culturais, encontros de motoclubes e celebrações inesquecíveis.</p>
+    <div class="mt-9 flex flex-col gap-4 sm:flex-row">
+      <a href="#contato" class="btn-primary">Verificar disponibilidade</a>
+      <a href="#videos" class="btn-secondary">Ouvir repertório / assistir</a>
+    </div>
+  </div>
+  <div class="absolute bottom-0 h-px w-full bg-gradient-to-r from-transparent via-amber-600/70 to-transparent"></div>
+</section>
+
+<section class="border-b border-white/10 bg-[#151515]">
+  <div class="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-5 py-8 md:grid-cols-4">
+    <div><p class="brand text-2xl text-amber-500">Ao vivo</p><p class="mt-1 text-xs text-slate-400">Experiência e presença de palco</p></div>
+    <div><p class="brand text-2xl text-amber-500">Som</p><p class="mt-1 text-xs text-slate-400">Estrutura conforme o evento</p></div>
+    <div><p class="brand text-2xl text-amber-500">Flexível</p><p class="mt-1 text-xs text-slate-400">Repertório adaptável</p></div>
+    <div><p class="brand text-2xl text-amber-500">Profissional</p><p class="mt-1 text-xs text-slate-400">Proposta e alinhamento técnico</p></div>
+  </div>
+</section>
+
+<section id="projeto" class="section-wrap">
+  <div class="grid items-center gap-12 md:grid-cols-2">
+    <div><p class="eyebrow">O projeto</p><h2 class="section-title">Música com identidade. <span class="text-amber-500">Entrega profissional.</span></h2></div>
+    <div class="space-y-5 text-slate-300 leading-8">
+      <p>Dom Elvis Acústico Guitar une a força do rock, a liberdade do blues e a versatilidade da música brasileira em apresentações construídas para cada ocasião.</p>
+      <p>Da recepção elegante ao show de encerramento, cada apresentação é planejada considerando perfil do público, dinâmica do espaço, duração, repertório e estrutura técnica.</p>
+      <p>O compromisso é entregar pontualidade, comunicação clara, organização e uma experiência musical consistente — do primeiro contato à desmontagem.</p>
+    </div>
+  </div>
+</section>
+
+<section id="formatos" class="section-wrap bg-[#141414]">
+  <div class="mx-auto max-w-7xl">
+    <p class="eyebrow">Onde a música acontece</p><h2 class="section-title">Um show para <span class="text-amber-500">cada ocasião.</span></h2>
+    <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="feature-card"><span class="card-icon">01</span><h3>Corporativos & Convenções</h3><p>Música ambiente sofisticada, recepção de convidados ou show de encerramento com volume e repertório adequados ao evento.</p></article>
+      <article class="feature-card"><span class="card-icon">02</span><h3>Motoclubes & Encontros Custom</h3><p>Clássicos do rock, blues, folk e country, com atitude, peso acústico e conexão com o público.</p></article>
+      <article class="feature-card"><span class="card-icon">03</span><h3>Culturais & Prefeituras</h3><p>Apresentação artística planejada, documentação comercial e alinhamento às exigências de contratação pública.</p></article>
+      <article class="feature-card"><span class="card-icon">04</span><h3>Festas, Bares & Pubs</h3><p>Repertório dinâmico que começa intimista e pode crescer até colocar o público para cantar junto.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="videos" class="section-wrap">
+  <div class="flex flex-wrap items-end justify-between gap-4"><div><p class="eyebrow">Experiência audiovisual</p><h2 class="section-title">Veja e <span class="text-amber-500">ouça.</span></h2></div><p class="max-w-md text-sm leading-6 text-slate-400">Adicione no painel os vídeos oficiais de apresentações, ensaios e produções.</p></div>
+  <div class="mt-9 grid gap-5 md:grid-cols-3">
+    {% for item in media_items %}
+      <a class="video-card" href="{{ item.url }}" target="_blank" rel="noopener noreferrer" aria-label="Assistir {{ item.title }}">
+        {% if item.thumbnail_url %}<img src="{{ item.thumbnail_url }}" alt="" loading="lazy">{% else %}<div class="video-placeholder"><span>▶</span></div>{% endif %}
+        <p>{{ item.title }}</p>
+      </a>
+    {% empty %}
+      <div class="video-card"><div class="video-placeholder"><span>▶</span></div><p>Vídeo de apresentação 01 — cadastre no painel</p></div>
+      <div class="video-card"><div class="video-placeholder"><span>▶</span></div><p>Vídeo ao vivo 02 — cadastre no painel</p></div>
+      <div class="video-card"><div class="video-placeholder"><span>▶</span></div><p>Vídeo acústico 03 — cadastre no painel</p></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="repertorio" class="section-wrap bg-[#141414]">
+  <div class="mx-auto max-w-7xl"><p class="eyebrow">Setlist</p><h2 class="section-title">Repertório <span class="text-amber-500">versátil.</span></h2>
+    <div class="mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Estilos musicais">
+      {% for genre in genres %}<button class="genre-tab {% if forloop.first %}active{% endif %}" data-genre="{{ genre.slug }}" role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">{{ genre.name }}</button>{% endfor %}
+    </div>
+    <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3" id="song-list">
+      {% for genre in genres %}{% for song in genre.songs.all %}{% if song.active %}<div class="song-row" data-song-genre="{{ genre.slug }}"><span class="text-amber-500">♪</span><span>{{ song.title }}{% if song.artist %}<small>{{ song.artist }}</small>{% endif %}</span></div>{% endif %}{% endfor %}{% endfor %}
+      {% if not genres %}<p class="text-slate-400">O repertório será atualizado em breve.</p>{% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="section-wrap">
+  <div class="grid gap-10 md:grid-cols-2">
+    <div><p class="eyebrow">Produção & estrutura</p><h2 class="section-title">Do formato acústico à <span class="text-amber-500">banda completa.</span></h2><p class="mt-5 leading-8 text-slate-300">A formação e a estrutura são definidas de acordo com o conceito, o público e as características técnicas do local.</p></div>
+    <div class="grid gap-4 sm:grid-cols-2">
+      {% for fmt in formats %}<article class="feature-card"><h3>{{ fmt.name }}</h3><p>{{ fmt.description }}</p><p class="mt-3 text-xs text-amber-500">{% if fmt.includes_sound %}Sonorização inclusa conforme escopo{% else %}Sonorização sob consulta{% endif %} • {{ fmt.duration_minutes }} min</p></article>{% empty %}
+      <article class="feature-card"><h3>Solo — Voz e Violão</h3><p>Formato intimista, versátil e elegante para diferentes espaços.</p></article>
+      <article class="feature-card"><h3>Duo — Percussão / Cajón</h3><p>Mais dinâmica e pulsação sem perder a essência acústica.</p></article>
+      <article class="feature-card"><h3>Banda completa</h3><p>Uma experiência de palco com mais peso e energia.</p></article>
+      <article class="feature-card"><h3>Sonorização</h3><p>Disponibilidade para pequeno e médio porte sob avaliação técnica.</p></article>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{% if testimonials %}
+<section class="section-wrap bg-[#141414]"><div class="mx-auto max-w-7xl"><p class="eyebrow">Quem contrata, recomenda</p><h2 class="section-title">Experiências <span class="text-amber-500">reais.</span></h2><div class="mt-9 grid gap-5 md:grid-cols-3">
+{% for t in testimonials %}<figure class="feature-card"><blockquote class="leading-7 text-slate-300">“{{ t.quote }}”</blockquote><figcaption class="mt-6 border-t border-white/10 pt-4"><strong>{{ t.author }}</strong><p class="text-xs text-slate-500">{{ t.role }}</p></figcaption></figure>{% endfor %}
+</div></div></section>
+{% endif %}
+
+<section id="contato" class="section-wrap">
+  <div class="grid gap-12 lg:grid-cols-[1.1fr_.9fr]">
+    <div><p class="eyebrow">Vamos conversar</p><h2 class="section-title">Seu evento merece uma trilha <span class="text-amber-500">à altura.</span></h2><p class="mt-5 max-w-lg leading-8 text-slate-300">Conte um pouco sobre a ocasião. Retornaremos para entender o formato ideal e verificar a disponibilidade da data.</p>
+      {% if messages %}<div class="mt-5 space-y-2">{% for message in messages %}<p class="rounded-lg border border-amber-600/40 bg-amber-950/30 p-3 text-sm">{{ message }}</p>{% endfor %}</div>{% endif %}
+      <form action="{% url 'quote_create' %}" method="post" class="mt-8 space-y-4">{% csrf_token %}
+        <div><label for="name">Nome *</label><input id="name" name="name" required maxlength="120" autocomplete="name" placeholder="Seu nome"></div>
+        <div><label for="whatsapp">WhatsApp *</label><input id="whatsapp" name="whatsapp" required maxlength="24" autocomplete="tel" placeholder="(11) 99999-9999"></div>
+        <div><label for="event_type">Tipo de evento *</label><select id="event_type" name="event_type" required><option value="">Selecione</option>{% for type in event_types %}<option value="{{ type.id }}">{{ type.name }}</option>{% endfor %}</select></div>
+        <div class="grid gap-4 sm:grid-cols-2"><div><label for="event_date">Data prevista</label><input id="event_date" name="event_date" type="date"></div><div><label for="city_state">Cidade / Estado *</label><input id="city_state" name="city_state" required maxlength="140" placeholder="Ex.: São Paulo / SP"></div></div>
+        <div><label for="message">Detalhes (opcional)</label><textarea id="message" name="message" rows="3" placeholder="Local, horário, público estimado e formato desejado"></textarea></div>
+        <label class="flex items-start gap-3 text-xs font-normal text-slate-400"><input type="checkbox" name="consent" required class="mt-1 accent-amber-600"> Autorizo o contato para tratar desta solicitação de orçamento e estou ciente do uso dos dados para essa finalidade.</label>
+        <button class="btn-primary w-full sm:w-auto" type="submit">Enviar solicitação</button>
+      </form>
+    </div>
+    <aside class="rounded-2xl border border-amber-700/30 bg-gradient-to-br from-[#21180f] to-[#111] p-7 sm:p-10">
+      <p class="eyebrow">Contato direto</p><h3 class="brand text-3xl">Vamos tirar seu evento do papel.</h3><p class="mt-4 leading-7 text-slate-300">Prefere falar diretamente? Chame no WhatsApp e envie os detalhes do evento.</p>
+      <a id="whatsapp-link" class="btn-primary mt-7 inline-flex" href="https://wa.me/{{ WHATSAPP_NUMBER }}?text=Ol%C3%A1%2C%20Dom%20Elvis!%20Gostaria%20de%20consultar%20a%20disponibilidade%20para%20um%20evento." target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+      <div class="mt-10 border-t border-white/10 pt-6"><p class="text-xs uppercase tracking-widest text-slate-500">Atuação</p><p class="mt-2 text-slate-300">Eventos corporativos • Culturais • Motoclubes • Festas • Bares e pubs</p></div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-white/10 bg-black px-5 py-9"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-5 sm:flex-row"><div><p class="brand tracking-[.18em]">DOM ELVIS</p><p class="mt-1 text-xs text-slate-500">Acústico Guitar — Música, Produção e Eventos</p></div><p class="text-xs text-slate-500">© {% now "Y" %} Dom Elvis. Todos os direitos reservados.</p><a href="#inicio" class="text-xs text-amber-500">Voltar ao topo ↑</a></div></footer>
+<script src="{% static 'js/site.js' %}" defer></script>
+</body></html>
