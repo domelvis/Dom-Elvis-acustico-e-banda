@@ -21,12 +21,12 @@ services:
     container_name: domelvis_web
     restart: unless-stopped
     env_file: .env
-    command: sh -c "python manage.py migrate --run-syncdb --noinput && python manage.py collectstatic --noinput && gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 3"
+    command: sh -c "python manage.py migrate --fake-initial --noinput && python manage.py collectstatic --noinput && gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 3"
     depends_on:
       db:
         condition: service_healthy
       flask-service:
-        condition: service_started
+        condition: service_healthy
     volumes:
       - django_static:/app/staticfiles
       - django_media:/app/media

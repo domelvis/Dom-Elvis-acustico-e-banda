@@ -1,0 +1,36 @@
+{% load static %}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{% block meta_description %}Dom Elvis Eventos & Acústico e Banda. Música ao vivo com identidade para eventos corporativos, culturais e celebrações.{% endblock %}">
+  <meta name="theme-color" content="#F5F1E8">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Dom Elvis Eventos & Acústico e Banda">
+  <meta property="og:title" content="{% block og_title %}Dom Elvis | Acoustic Rock & Vintage Prestige{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}A energia do rock e a sofisticação do acústico para eventos memoráveis.{% endblock %}">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=85">
+  <meta property="og:image:alt" content="Imagem de capa do projeto Dom Elvis">
+  <meta property="og:url" content="{{ request.build_absolute_uri }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>{% block title %}Dom Elvis | Eventos & Acústico e Banda{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="{% static 'css/site.css' %}?v=20261127-footer">
+  {% block extra_head %}{% endblock %}
+</head>
+<body class="bg-[#F5F1E8] text-[#292720] antialiased">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  {% include "core/partials/navbar.html" %}
+  <main id="conteudo">
+    {% block content %}{% endblock %}
+  </main>
+  {% include "core/partials/footer.html" %}
+  <script src="{% static 'js/site.js' %}" defer></script>
+  {% block extra_scripts %}{% endblock %}
+</body>
+</html>
